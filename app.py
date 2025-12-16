@@ -161,7 +161,7 @@ def run_agentic_loop(user_query, target_language='en'):
 st.title("GovGuide")
 st.markdown("Your personal guide to discovering and understanding Indian Government Schemes.")
 
-tab1, tab2, tab3, tab4, tab5 = st.tabs(["Home", "Scheme Finder", "AI Agent Chat", "All Schemes", "Document Analyzer"])
+tab1, tab2, tab3, tab4, tab5 = st.tabs(["Home", "Scheme Finder", "Chat Assistant", "All Schemes", "Document Analyzer"])
 
 with tab1:
     st.header("Why This Project Matters")

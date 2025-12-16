@@ -145,7 +145,7 @@ def main():
     with open(output_filename, 'w', encoding='utf-8') as f:
         json.dump(all_extracted_schemes, f, indent=4, ensure_ascii=False)
     
-    print("-" * 50)
+    print('-' * 50)
     print(f"Successfully saved {len(all_extracted_schemes)} schemes to {output_filename}")
     
     print("\nLoading the new data into a Pandas DataFrame:")
